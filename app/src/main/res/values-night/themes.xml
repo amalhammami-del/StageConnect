@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.StageConnect" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/emerald</item>
+        <item name="colorSecondaryContainer">@color/emerald_light</item>
+        <item name="colorOnSecondaryContainer">@color/emerald_dark</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>
